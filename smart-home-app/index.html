@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Control Panel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1>🏠 Smart Home Control</h1>
+                <div class="header-stats">
+                    <span id="active-devices-count">0 devices active</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="app-nav">
+            <button class="nav-btn active" data-view="home">
+                <span class="nav-icon">🏡</span>
+                <span>Home Overview</span>
+            </button>
+            <div id="room-nav-buttons"></div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="app-main">
+            <!-- Home Overview View -->
+            <section id="home-view" class="view active">
+                <h2>All Rooms</h2>
+                <div id="rooms-grid" class="rooms-grid"></div>
+            </section>
+
+            <!-- Room Detail View -->
+            <section id="room-view" class="view">
+                <div class="room-header">
+                    <button class="back-btn" id="back-to-home">← Back</button>
+                    <h2 id="room-title">Room Name</h2>
+                    <div class="room-stats">
+                        <span id="room-device-count">0 devices</span>
+                    </div>
+                </div>
+                <div id="devices-grid" class="devices-grid"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>Smart Home Control Panel © 2026</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
