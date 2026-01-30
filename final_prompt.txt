@@ -1,0 +1,31 @@
+You are a senior front-end engineer.
+
+Your task is to design and implement a complete Smart Home Device Control web application from scratch.
+
+Application Description:
+The application allows users to monitor and control smart home devices across different rooms.
+
+Core Functional Requirements:
+1. The application must support:
+   - Managing multiple rooms (e.g. Living Room, Bedroom, Kitchen)
+   - Managing devices within rooms (lights, thermostat, plugs, etc.)
+2. For each device:
+   - Display current status (on/off, value, mode)
+   - Allow user interaction to change the status
+3. The application must include:
+   - A home overview screen showing all rooms and device summaries
+   - A room detail screen showing devices in that room
+
+Non-functional Requirements:
+- No real device integration required
+- Use mock data and simulated state changes
+- UI should clearly reflect device states and interactions
+
+Technology:
+- Any frontend framework or vanilla JS is allowed.
+
+Deliverables:
+- App structure and navigation
+- Room and device data models
+- Interactive UI components for device control
+- Explanation of how state changes propagate through the UI
