@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Home Control</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Orbit Home</div>
+    <div class="nav-actions">
+      <button class="chip">Mock mode</button>
+      <button id="reset-btn" class="ghost">Reset state</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section id="home-view" class="view active">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Overview</p>
+          <h1>Smart Home Control Panel</h1>
+          <p class="lede">Monitor and control every room with immediate feedback and realistic device behavior.</p>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+
+      <div class="section-header">
+        <h2>Rooms</h2>
+        <p class="hint">Click a room to manage its devices.</p>
+      </div>
+      <div id="room-grid" class="room-grid"></div>
+    </section>
+
+    <section id="room-view" class="view">
+      <div class="section-header">
+        <div class="breadcrumbs">
+          <button id="back-btn" class="link">← Back to overview</button>
+          <span class="crumb" id="room-crumb"></span>
+        </div>
+        <div class="room-meta" id="room-meta"></div>
+      </div>
+      <div id="device-list" class="device-list"></div>
+    </section>
+  </main>
+
+  <footer class="footnote">
+    <p>State is simulated locally. Every interaction updates the UI instantly.</p>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
