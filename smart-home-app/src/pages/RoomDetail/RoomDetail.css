@@ -1,0 +1,86 @@
+/* Room Detail Styling */
+.room-detail {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.room-detail-header {
+  margin-bottom: 40px;
+}
+
+.back-button {
+  background: transparent;
+  border: 2px solid #2196F3;
+  color: #2196F3;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  background: #2196F3;
+  color: white;
+}
+
+.room-detail-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 36px;
+  color: #333;
+}
+
+.room-detail-header p {
+  margin: 0;
+  font-size: 18px;
+  color: #666;
+}
+
+.devices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.no-devices {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-devices p {
+  margin: 0;
+  font-size: 18px;
+  color: #666;
+}
+
+.error-message {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.error-message h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.error-message button {
+  background: #2196F3;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.error-message button:hover {
+  background: #1976D2;
+}
