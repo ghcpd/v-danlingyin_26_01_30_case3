@@ -1,0 +1,136 @@
+/* Device Card Styling */
+.device-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.device-card.active {
+  border-color: #4CAF50;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.2);
+}
+
+.device-card.inactive {
+  border-color: #ddd;
+  opacity: 0.8;
+}
+
+.device-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.device-icon {
+  font-size: 32px;
+}
+
+.device-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.device-status {
+  margin-bottom: 16px;
+}
+
+.status-indicator {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-indicator.on {
+  background: #4CAF50;
+  color: white;
+}
+
+.status-indicator.off {
+  background: #999;
+  color: white;
+}
+
+.device-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toggle-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.toggle-button.on {
+  background: #f44336;
+  color: white;
+}
+
+.toggle-button.on:hover {
+  background: #d32f2f;
+}
+
+.toggle-button.off {
+  background: #4CAF50;
+  color: white;
+}
+
+.toggle-button.off:hover {
+  background: #45a049;
+}
+
+/* Thermostat Specific Styles */
+.temperature-display {
+  text-align: center;
+  margin: 16px 0;
+}
+
+.temp-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+}
+
+.temp-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.temp-button {
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #2196F3;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.temp-button:hover:not(:disabled) {
+  background: #1976D2;
+  transform: scale(1.05);
+}
+
+.temp-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
