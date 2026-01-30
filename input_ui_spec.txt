@@ -1,0 +1,19 @@
+Application Name: Smart Home Control Panel
+
+Entities:
+- Room (id, name)
+- Device (id, roomId, type, status, value)
+
+Device Types Examples:
+- Light (on/off)
+- Thermostat (temperature value)
+- Smart Plug (on/off)
+
+UI Expectations:
+- Immediate visual feedback on interaction
+- Clear grouping of devices by room
+- Simple but realistic control behaviors
+
+Constraints:
+- Desktop-first web application
+- Focus on interaction correctness, not visual polish
